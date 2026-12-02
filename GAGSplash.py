@@ -8,7 +8,7 @@ from random import randint
 
 from .GAGInstance import GAGInstance as GAGI
 
-VERSION_NUMBER = "2.0.0"
+VERSION_NUMBER = "2.0.1"
 
 class SplashScreen(GAGState):
     def create(self):

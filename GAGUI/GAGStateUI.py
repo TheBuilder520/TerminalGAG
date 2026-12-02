@@ -57,7 +57,7 @@ class GAGStateUI(GAGState):
                 else:
                     self.playSound("denied")
 
-            if GAGI.GAGKeyboard.ENTER or self.GAGKeyboard.SPACE:
+            if GAGI.GAGKeyboard.ENTER or GAGI.GAGKeyboard.SPACE:
                 for item in self.__selectableItems:
                     if item.selectionX == self.__selectionX and item.selectionY == self.__selectionY and item.visible:
                         item.onSelect()
